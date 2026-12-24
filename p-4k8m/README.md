@@ -1,0 +1,51 @@
+# Figure label proofing
+
+Use this package to prepare approved label edits, check returned artwork, and publish a reviewed scientific figure with its evidence. It runs locally and does not call an image model or recognize text automatically.
+
+## Installation and layout
+
+Copy the folder to `/skills/weekly-skill` or work from its root. Use CPython 3.9 or later.
+Install Pillow 9.1 or later in the runtime for PNG and JPEG work. PyMuPDF enables raster comparison for SVG.
+A standard-library SVG route produces inspectable vector tiles when the renderer is unavailable.
+The full synthetic suite exercises Pillow and PyMuPDF when installed.
+
+| Location | Purpose |
+| --- | --- |
+| `SKILL.md` | Workflow, worksheet and container commands |
+| `scripts/figure_intake.py` | Resource, language, glossary and font discovery |
+| `scripts/proof_labels.py` | Prompt compilation, edits, audit and attestation |
+| `scripts/review_tiles.py` | White compositing, alignment and independent tile checks |
+| `scripts/release_evidence.py` | Contract filtering, report, CSV and standalone replay |
+| `docs/` | [Review rules](docs/qa_rules.md) and [contract mappings](docs/contract_and_fallbacks.md) |
+| `demo/` and `tests/` | Temporary offline example and fault tests |
+
+## Quickstart
+
+Run these commands from the package root. The demo creates its own editable pilot-batch diagram and verifies the release in a temporary directory.
+
+Run `python3 -B demo/guardrail_probes.py` for six offline synthetic guardrail probes. These are not official benchmark scores.
+
+```sh
+python3 -B demo/smoke_demo.py
+python3 -B -m unittest discover -s tests -v
+```
+
+For live work use [the worksheet and command sequence](SKILL.md). Put `case.json`, `task.md` and artwork in the input directory.
+Keep the approved wording separate from the reviewer's transcription. Inspect each candidate before attesting.
+
+| Flag | Effect |
+| --- | --- |
+| `--inbox`, `--bench`, `--release` | Set disjoint source, scratch and output directories. |
+| `--worksheet NAME` | Fill undeclared case fields from a scratch JSON file. |
+| `--inspect` | Write `inspect_digest.md`, `worksheet.starter.json`, `prompt.json` and `locked_prompt.txt` in scratch. No patches or boxes are required. |
+| `--native-edit NAME` | Check a whole PNG or JPEG returned to scratch by an image editor. |
+| `--edit-tool PATH` | Use an explicitly trusted local adapter. |
+| `--attest NAME` | Check the independent reading file in scratch and finalize. |
+| No action flag | Perform an editable SVG correction. |
+
+Use `--native-edit native.png --attest reading.json` together for one-pass verification.
+For native edits without visual tools, `--text-only` permits structural review with an explicit OCR warning.
+Every supplied reading is checked. The tile checker accepts `--bench`.
+Exit 0 means the requested inspection, tile check, replay or release succeeded.
+Exit 2 signals a missing reading, invalid input or failed verification. Check the receipt and scratch index.
+Advisories alone never make a valid release partial. The MIT license is in [`LICENSE.md`](LICENSE.md).
