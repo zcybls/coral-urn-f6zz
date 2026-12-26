@@ -1,0 +1,87 @@
+# Contract and fallback behavior
+
+## Discovery and timing
+
+The first phase reads `paper`, `papers` or `source`. With none present, it discovers PDF, TXT and
+Markdown files under the input tree, excluding `task.md`. Use an explicit list when other documents
+are present. The physical page text and caption candidates appear in `paper_index.json`.
+`paper_digest.md` summarizes physical locations, design information and warnings.
+Caption detection recognizes lines beginning with common figure, table, plate and scheme labels.
+It cannot identify every wrapped caption or recover text from a scanned image.
+
+Check the root, `output_contract` and `constraints` for `slide_count`, `page_count`, `num_slides`
+or the existing `page_target`. Each exact target includes the opening page.
+If several `max_slides` values apply, use their minimum. A shorter talk can satisfy a maximum.
+The total time may be `talk_seconds`, `duration_seconds` or `duration_minutes`.
+Minutes must convert to whole seconds. Conflicting exact limits or an overfull plan stop publication.
+If all page times are supplied, their sum can supply a missing total.
+
+## Templates and adaptation
+
+`template` accepts local PPTX and POTX files. The POTX content type is converted in memory.
+The design lock covers both XML and relationship parts under the slide masters, layouts and theme.
+A frozen AutoFit declaration appears as a warning. The master remains byte-identical.
+Generated slide text, notes and native chart text have independent checks for automatic resizing.
+Set `east_asian_font` to an installed family for CJK runs. The default is Microsoft YaHei.
+Font matching is advisory. The dark-background flag identifies solid direct or resolved theme colors.
+Inspect image backgrounds and gradients manually.
+
+`starting_deck` adapts an existing presentation. With no separate template, shared page slots keep
+their original layouts while the scientific shapes, timing and notes are rebuilt from the plan.
+Additional sections receive new slides. Surplus original slides are removed from the new deck.
+A separate `template` takes precedence for the output design. In that mode the starting deck
+provides the before inventory and the supplied template provides the layouts.
+`slide_changes.json` records each slide's action, text, object counts and before/after XML digests.
+Check old and new charts, figures and assumptions explicitly when reviewing an adaptation.
+
+## Output mapping
+
+Use the following pattern for a closed file list with a named presentation.
+
+```json
+{
+  "case_id": "seminar-F07",
+  "constraints": {"slide_count": 2, "duration_minutes": 1},
+  "output_contract": {
+    "required": ["slides", "slide_count", "duration_seconds", "status"],
+    "required_files": ["slides/seminar.pptx", "speaker_notes.md", "result.json"],
+    "allowed_files": ["slides/seminar.pptx", "speaker_notes.md", "result.json"]
+  },
+  "aliases": {"slides": "deck"}
+}
+```
+
+A single requested PPTX or PDF filename replaces the standard name. `required_files` and
+`expected_files` are minimum requirements. Without a restricting `allowed_files` list,
+the release includes the full evidence bundle. A restrictive list must permit `result.json`. An empty list allows the full bundle.
+Other artifacts go to a separate directory under the work root. `files` tracks published artifacts
+and `work_files` locates the diverted evidence. `additionalProperties: false` constrains JSON
+fields separately. A missing required file or an unresolved result binding blocks completion.
+
+The evidence bundle includes `report.md`, `reproduce.py`, `evidence_map.json`, `speaker_notes.md`,
+`talk_frames.json`, `talk_review.json`, the authored talk and available proofs.
+The replay embeds the local implementation and resolved plan. Keep the original paper, case,
+task, starting deck and template for replay. Use a separate replay directory to compare outputs.
+Presentation bytes can vary with package metadata. Compare verified claims, notes and timings.
+
+## Recovery
+
+| Condition | Behavior |
+|---|---|
+| Missing optional renderer | Numbered wireframes and a warning accompany the verified editable talk. |
+| Mandatory PDF or preview missing | The receipt lists the missing file and remains partial. |
+| Missing authoring library | The evidence and notes remain available, and the missing deck is a blocker. |
+| Incorrect quotation, copied cue, altered chart or design | Stop publication and repair the underlying source or plan. |
+| Inconsistent limits | Review every constraint and count the cover within the target. |
+
+## Final values
+
+Read JSON Schema `required` and `properties`, per-key objects with `type`, `required` and `value`,
+or `required_fields`, `required_files` and `allowed_files`. Preserve the case ID. Use
+`--finalize-values /app/work/contract_values.json` for verified top-level fields. Preserve numbers,
+strings, booleans, arrays and objects as JSON. Recheck the receipt after correcting any mapping.
+
+
+Reruns replace verified files atomically. Open runs preserve unrelated files. If a stricter file list
+excludes existing unrelated files, recover them under the work directory at the path recorded in
+`output_contract_check.previous_output_directory`.
