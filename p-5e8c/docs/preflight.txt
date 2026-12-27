@@ -1,0 +1,110 @@
+$ python -B -m unittest discover -s tests -v
+test_00_source_hygiene (test_academic_workflow.AcademicPackage.test_00_source_hygiene) ... ok
+test_01_public (test_academic_workflow.AcademicWorkflow.test_01_public) ... ok
+test_02_template (test_academic_workflow.AcademicWorkflow.test_02_template) ... ok
+test_03_sources (test_academic_workflow.AcademicWorkflow.test_03_sources) ... ok
+test_04_claims (test_academic_workflow.AcademicWorkflow.test_04_claims)
+Match labels, not just nearby numbers, and keep uncertain evidence reviewable. ... ok
+test_05_surgery_append_and_stale_values (test_academic_workflow.AcademicWorkflow.test_05_surgery_append_and_stale_values) ... ok
+test_address_and_numeric_preconditions (test_cache_pair.PointEdits.test_address_and_numeric_preconditions) ... ok
+test_cached_and_embedded_tampering_are_independent (test_cache_pair.PointEdits.test_cached_and_embedded_tampering_are_independent) ... ok
+test_formula_cell_is_never_replaced (test_cache_pair.PointEdits.test_formula_cell_is_never_replaced) ... ok
+test_real_two_series_powerpoint_reopens (test_cache_pair.PointEdits.test_real_two_series_powerpoint_reopens) ... ok
+test_refuse_unsafe_bindings_and_aliased_objects (test_cache_pair.PointEdits.test_refuse_unsafe_bindings_and_aliased_objects) ... ok
+test_standalone_readback (test_cache_pair.PointEdits.test_standalone_readback) ... ok
+test_two_member_patch_honours_sheet_and_reverse_xml_order (test_cache_pair.PointEdits.test_two_member_patch_honours_sheet_and_reverse_xml_order) ... ok
+test_low_contrast_and_text_reflow_are_reviewable (test_deck_inventory.DeckInventory.test_low_contrast_and_text_reflow_are_reviewable) ... ok
+test_prepopulated_edits_with_weak_quote_survive_replay (test_deck_inventory.DeckInventory.test_prepopulated_edits_with_weak_quote_survive_replay) ... ok
+test_read_only_multiple_decks_notes_tables_and_cached_series (test_deck_inventory.DeckInventory.test_read_only_multiple_decks_notes_tables_and_cached_series) ... ok
+test_starter_is_executable_and_preserves_every_source_page (test_deck_inventory.DeckInventory.test_starter_is_executable_and_preserves_every_source_page) ... ok
+test_starter_prefers_named_template_and_keeps_requested_pages (test_deck_inventory.DeckInventory.test_starter_prefers_named_template_and_keeps_requested_pages) ... ok
+test_timeout_keeps_editable_file_and_verifies_last_plan (test_deck_inventory.DeckInventory.test_timeout_keeps_editable_file_and_verifies_last_plan) ... ok
+test_weak_page_anchors_keep_summary_but_block_changed_signs_and_units (test_deck_inventory.DeckInventory.test_weak_page_anchors_keep_summary_but_block_changed_signs_and_units) ... ok
+test_bad_contract_data_never_confirms_an_empty_delivery (test_delivery_contract.OutputChecks.test_bad_contract_data_never_confirms_an_empty_delivery) ... ok
+test_closed_schema_rejects_escape_and_missing_fields (test_delivery_contract.OutputChecks.test_closed_schema_rejects_escape_and_missing_fields) ... ok
+test_named_artifacts_and_optional_schema_fields (test_delivery_contract.OutputChecks.test_named_artifacts_and_optional_schema_fields) ... ok
+test_presence_tracks_real_files_and_does_not_override_review (test_delivery_contract.OutputChecks.test_presence_tracks_real_files_and_does_not_override_review) ... ok
+test_auto_fit_ghost_and_cjk_repair_preserves_fields (test_delivery_safeguards.ReleaseSafeguards.test_auto_fit_ghost_and_cjk_repair_preserves_fields) ... ok
+test_every_template_xml_and_relationship_is_locked (test_delivery_safeguards.ReleaseSafeguards.test_every_template_xml_and_relationship_is_locked) ... ok
+test_final_workbook_keeps_distinct_points_and_last_write_per_point (test_delivery_safeguards.ReleaseSafeguards.test_final_workbook_keeps_distinct_points_and_last_write_per_point) ... ok
+test_missing_notes_page_and_missing_body_are_created_on_demand (test_delivery_safeguards.ReleaseSafeguards.test_missing_notes_page_and_missing_body_are_created_on_demand) ... ok
+test_missing_pdf_keeps_the_verified_editable_deck (test_delivery_safeguards.ReleaseSafeguards.test_missing_pdf_keeps_the_verified_editable_deck) ... ok
+test_missing_required_render_is_an_unresolved_requirement (test_delivery_safeguards.ReleaseSafeguards.test_missing_required_render_is_an_unresolved_requirement) ... ok
+test_new_cover_identifier_is_rejected (test_delivery_safeguards.ReleaseSafeguards.test_new_cover_identifier_is_rejected) ... ok
+test_no_op_edits_and_identity_order_keep_original_bytes (test_delivery_safeguards.ReleaseSafeguards.test_no_op_edits_and_identity_order_keep_original_bytes) ... ok
+test_numeric_text_is_checked_without_losing_zero (test_delivery_safeguards.ReleaseSafeguards.test_numeric_text_is_checked_without_losing_zero) ... ok
+test_only_changed_slides_lose_active_autofit (test_delivery_safeguards.ReleaseSafeguards.test_only_changed_slides_lose_active_autofit) ... ok
+test_optional_renderer_and_allowlist_keep_evidence (test_delivery_safeguards.ReleaseSafeguards.test_optional_renderer_and_allowlist_keep_evidence) ... ok
+test_paragraph_expansion_respects_run_and_field_boundaries (test_delivery_safeguards.ReleaseSafeguards.test_paragraph_expansion_respects_run_and_field_boundaries) ... ok
+test_picture_replacement_resets_crop_and_preserves_unrelated_text (test_delivery_safeguards.ReleaseSafeguards.test_picture_replacement_resets_crop_and_preserves_unrelated_text) ... ok
+test_reopen_detects_text_table_chart_and_workbook_substitution (test_delivery_safeguards.ReleaseSafeguards.test_reopen_detects_text_table_chart_and_workbook_substitution) ... ok
+test_requested_pdf_and_previews_are_handed_off_and_verified (test_delivery_safeguards.ReleaseSafeguards.test_requested_pdf_and_previews_are_handed_off_and_verified) ... ok
+test_standalone_replay_and_rejection_of_changed_snapshot (test_delivery_safeguards.ReleaseSafeguards.test_standalone_replay_and_rejection_of_changed_snapshot) ... ok
+test_styled_cross_run_change_ignores_dynamic_number (test_delivery_safeguards.ReleaseSafeguards.test_styled_cross_run_change_ignores_dynamic_number) ... ok
+test_template_autofit_conflict_is_recorded_without_mutation (test_delivery_safeguards.ReleaseSafeguards.test_template_autofit_conflict_is_recorded_without_mutation) ... ok
+test_utf8_relationship_decoder_is_single_pass (test_delivery_safeguards.ReleaseSafeguards.test_utf8_relationship_decoder_is_single_pass) ... ok
+test_allowlist_reroute_and_non_mapping_issue (test_delivery_values.DeliveryValues.test_allowlist_reroute_and_non_mapping_issue) ... Inspect unmatched rows
+Unresolved result fields: ratio
+ok
+test_incomplete_claim_wrong_case_wrong_type_and_changed_artifact (test_delivery_values.DeliveryValues.test_incomplete_claim_wrong_case_wrong_type_and_changed_artifact) ... Unresolved result fields: details, enabled, note, ratio, values
+ok
+test_linked_output_is_rejected_before_writing (test_delivery_values.DeliveryValues.test_linked_output_is_rejected_before_writing) ... ok
+test_mid_publish_error_restores_previous_artifacts_and_receipt (test_delivery_values.DeliveryValues.test_mid_publish_error_restores_previous_artifacts_and_receipt) ... Simulated interruption
+ok
+test_nested_defaults_dotted_fields_and_verified_type_conflict (test_delivery_values.DeliveryValues.test_nested_defaults_dotted_fields_and_verified_type_conflict) ... Unresolved result fields: fit.p, policy.version
+Unresolved result fields: n
+ok
+test_open_draft_rerun_and_typed_finalize (test_delivery_values.DeliveryValues.test_open_draft_rerun_and_typed_finalize) ... Unresolved result fields: details, enabled, note, ratio, values
+Unresolved result fields: details, enabled, note, ratio, values
+ok
+test_parent_escape_rejected_before_writing (test_delivery_values.DeliveryValues.test_parent_escape_rejected_before_writing) ... ok
+test_bad_render_restores_original_and_keeps_the_attempt (test_revision_flow.RevisionCycle.test_bad_render_restores_original_and_keeps_the_attempt) ... ok
+test_build_without_renderer_preserves_design (test_revision_flow.RevisionCycle.test_build_without_renderer_preserves_design) ... ok
+test_fresh_reopen_detects_replaced_untouched_xml (test_revision_flow.RevisionCycle.test_fresh_reopen_detects_replaced_untouched_xml) ... ok
+test_installed_package_identity_and_entry (test_revision_flow.RevisionCycle.test_installed_package_identity_and_entry) ... ok
+test_invalid_linked_reading_rolls_back_all_versions (test_revision_flow.RevisionCycle.test_invalid_linked_reading_rolls_back_all_versions) ... ok
+test_order_after_unqualified_text_edit (test_revision_flow.RevisionCycle.test_order_after_unqualified_text_edit) ... ok
+test_read_only_utf16_case_and_supplemental_plan (test_revision_flow.RevisionCycle.test_read_only_utf16_case_and_supplemental_plan) ... ok
+test_router_and_protected_paths (test_revision_flow.RevisionCycle.test_router_and_protected_paths) ... ok
+test_surgical_release_and_live_diff (test_revision_flow.RevisionCycle.test_surgical_release_and_live_diff) ... ok
+test_cli_never_overwrites_the_source (test_run_surgery.ScientificRunEdits.test_cli_never_overwrites_the_source) ... ok
+test_escaped_content_custom_prefix_and_bold_runs (test_run_surgery.ScientificRunEdits.test_escaped_content_custom_prefix_and_bold_runs) ... ok
+test_fill_empty_table_cells_and_keep_paragraph_properties (test_run_surgery.ScientificRunEdits.test_fill_empty_table_cells_and_keep_paragraph_properties) ... ok
+test_fixed_frames_protect_runs_fields_and_hyperlinks (test_run_surgery.ScientificRunEdits.test_fixed_frames_protect_runs_fields_and_hyperlinks) ... ok
+test_invalid_requests_and_ambiguous_xml_are_blocked (test_run_surgery.ScientificRunEdits.test_invalid_requests_and_ambiguous_xml_are_blocked) ... ok
+test_no_search_inside_or_across_fields_breaks_or_paragraphs (test_run_surgery.ScientificRunEdits.test_no_search_inside_or_across_fields_breaks_or_paragraphs) ... ok
+test_refuse_fields_inside_target_cell_and_merged_continuation (test_run_surgery.ScientificRunEdits.test_refuse_fields_inside_target_cell_and_merged_continuation) ... ok
+test_repeated_digits_cannot_shift_the_bold_titer_boundary (test_run_surgery.ScientificRunEdits.test_repeated_digits_cannot_shift_the_bold_titer_boundary) ... ok
+test_replacement_is_local_even_with_repeated_word_elsewhere (test_run_surgery.ScientificRunEdits.test_replacement_is_local_even_with_repeated_word_elsewhere) ... ok
+test_split_run_keeps_all_format_bytes_and_adjacent_text (test_run_surgery.ScientificRunEdits.test_split_run_keeps_all_format_bytes_and_adjacent_text) ... ok
+test_table_exact_whole_cell_value_and_ordinary_shape_isolation (test_run_surgery.ScientificRunEdits.test_table_exact_whole_cell_value_and_ordinary_shape_isolation) ... ok
+test_changed_slide_count_or_aspect (test_slide_pixels.SlideChanges.test_changed_slide_count_or_aspect) ... ok
+test_empty_template_build (test_slide_pixels.SlideChanges.test_empty_template_build) ... ok
+test_exact_boundaries_and_conserved_page (test_slide_pixels.SlideChanges.test_exact_boundaries_and_conserved_page) ... ok
+test_help_without_installed_packages (test_slide_pixels.SlideChanges.test_help_without_installed_packages) ... ok
+test_invalid_targets_modes_and_bad_inputs (test_slide_pixels.SlideChanges.test_invalid_targets_modes_and_bad_inputs) ... ok
+test_new_overlap_and_clipped_word_are_reported (test_slide_pixels.SlideChanges.test_new_overlap_and_clipped_word_are_reported) ... ok
+test_office_session_retains_final_pdf_and_page_preview (test_slide_pixels.SlideChanges.test_office_session_retains_final_pdf_and_page_preview) ... ok
+test_reordered_and_removed_pages_use_original_positions (test_slide_pixels.SlideChanges.test_reordered_and_removed_pages_use_original_positions) ... ok
+test_stale_previews_never_certify_an_export (test_slide_pixels.SlideChanges.test_stale_previews_never_certify_an_export) ... ok
+test_unexpected_and_invisible_changes (test_slide_pixels.SlideChanges.test_unexpected_and_invisible_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 80 tests in 69.884s
+
+OK
+[exit 0]
+
+$ python -B demo/guardrail_probes.py
+PASS Untouched slide text drift
+PASS Frozen master drift
+PASS Stale chart cache
+PASS Stale embedded worksheet
+PASS Formula overwritten by a scalar
+PASS Active AutoFit on a revised page
+GUARDRAIL PROBES: 6/6 passed
+[exit 0]
+
+$ python -B demo/smoke_demo.py
+Verified a styled edit, a no-op, the source snapshot and a byte-identical standalone replay.
+[exit 0]
